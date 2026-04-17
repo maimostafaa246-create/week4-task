@@ -1,0 +1,83 @@
+/* تكليف 1 */
+/* .center-flex{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.center-position{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.circle-100{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+.circle-200{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+div{
+    background-color: red;
+    font-size: 24px;
+} */
+
+
+/* تكليف2 */
+*{
+     box-sizing:border-box ;
+}
+div{
+    width: 300px;
+    padding: 10px;
+    background-color: #ddd;
+    margin: 30px auto;
+    position: relative;
+}
+.arrow.top::after{
+    position: absolute;
+    content: "";
+    width: 0px;
+    height: 0px;
+    border: 10px solid;
+    border-color: transparent transparent #ddd transparent;
+    top: -19px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.arrow.bottom::after{
+    position: absolute;
+    content: "";
+    width: 0px;
+    height: 0px;
+    border: 10px solid;
+    border-color: #ddd transparent transparent transparent;
+    bottom: -19px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.arrow.right::after{
+    position: absolute;
+    content: "";
+    width: 0px;
+    height: 0px;
+    border: 10px solid;
+    border-color: transparent transparent transparent #ddd;
+    right: -19px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.arrow.left::after{
+    position: absolute;
+    content: "";
+    width: 0px;
+    height: 0px;
+    border: 10px solid;
+    border-color: transparent #ddd transparent transparent;
+    left: -19px;
+    top: 50%;
+    transform: translateY(-50%);
+}

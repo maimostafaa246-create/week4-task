@@ -1,0 +1,51 @@
+
+/* تكليف1 */
+/* div.main.red{
+    color: red;
+} */
+
+/* تكليف 2 */
+/* .parent .child:nth-child(2){
+    color: red;
+} */
+
+/* تكليف3 */
+/* .parent .baby:only-child{
+    color: red;
+} */
+
+/* تكليف4 */
+/* p+div+div+
+[title="Elzero"],
+[title="Hello"],
+[title="HTML"]
+{
+    color: red;
+} */
+
+
+/* تكليف5 */
+/* div:nth-child(2) div {
+    color: red;
+} */
+
+
+/* تكليف6  */
+/* div:not(.no-need)>div:nth-last-of-type(2){
+    color: red;
+} */
+
+
+/* تكليف7 */
+/* div:first-child :nth-child(5)
+{
+    color: red;
+} */
+
+
+/* تكليف8  */
+div:not(:first-child):not(:last-child),
+p:not(:nth-child(2))
+{
+    color:red;
+}

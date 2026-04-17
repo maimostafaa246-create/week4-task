@@ -1,0 +1,313 @@
+*{
+    box-sizing: border-box;
+}
+/* تكليف1 */
+/* body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+div{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 5px solid;
+    border-color: #ed185b;
+    border-right-color: transparent;
+    position: relative;
+    animation-name: turn;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+div:hover{
+    animation-play-state:paused ;
+}
+div::before {
+    position: absolute;
+    content: "";
+    border-radius: 50%;
+    width: calc(100% + 15px);
+    height: calc(100% + 15px);
+    border: 5px solid;
+    border-color:#1795e2 ;
+    border-left-color: transparent;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+div::after {
+    position: absolute;
+    content: "";
+    border-radius: 50%;
+    width: calc(100% + 30px);
+    height: calc(100% + 30px);
+    border: 5px solid;
+    border-color:#f6bb6b ;
+    border-top-color: transparent;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+@keyframes turn {
+    from{
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(180deg);
+    }
+} */
+
+/* تكليف2 */
+/* body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+div{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 5px solid;
+    border-color:#1795e2;
+    border-bottom-color: transparent;
+    position: relative;
+    animation: turn  1s infinite linear paused;
+    
+}
+div:hover,
+div:hover::before,
+div:hover::after{
+    animation-play-state:running ;
+}
+div::before {
+    position: absolute;
+    content: "";
+    border-radius: 50%;
+    width: calc(100% + 15px);
+    height: calc(100% + 15px);
+    border: 5px solid;
+    border-color:#f6bb6b;
+    border-bottom-color: transparent;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    animation: turn  5s infinite linear paused;
+}
+div::after {
+    position: absolute;
+    content: "";
+    border-radius: 50%;
+    width: calc(100% + 30px);
+    height: calc(100% + 30px);
+    border: 5px solid;
+    border-color:black ;
+    border-bottom-color: transparent;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    animation: turn  9s infinite linear paused;
+}
+@keyframes turn {
+    from{
+        transform: translate(-50%,-50%) rotate(0deg);
+    }
+    to {
+        transform:translate(-50%,-50%) rotate(180deg);
+    }
+} */
+
+
+/* تكليف3 */
+/* body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+span {
+    display: block;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #ccc;
+    border: 5px solid black;
+    border-left-color: transparent;
+    animation: spin 1s infinite linear reverse;
+}
+@keyframes spin {
+    from{
+        transform:rotate(0deg)
+    }
+    to{
+        transform: rotate(360deg);
+    }
+} */
+
+
+/* تكليف 4 */
+.parent {
+    margin: 50px auto;
+    background-color: #cccccc;
+    width: 850px;
+    height: 700px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.e {
+    width: 400px;
+    height: 700px;
+    display: grid;
+    grid-template-columns:repeat(4,100px) ;
+    grid-template-rows: 100px 200px 100px 200px 100px;
+    position: relative;
+}
+.e div,
+.l div {
+    background-color: #323234;
+}
+.e .one {
+    grid-column-start: 1;
+    grid-column-end: 5;
+    grid-row-start: 1;
+    grid-row-end: 2;
+}
+.e .two {
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 2;
+    grid-row-end: 3;
+}
+.e .three {
+    grid-column-start: 1;
+    grid-column-end: 5;
+    grid-row-start: 3;
+    grid-row-end: 4;
+}
+.e .four {
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 4;
+    grid-row-end: 5;
+}
+.e .five {
+    grid-column-start: 1;
+    grid-column-end: 5;
+    grid-row-start: 5;
+    grid-row-end: 6;
+}
+.l {
+    width: 400px;
+    height: 700px;
+    display: grid;
+    grid-template-columns:repeat(4,100px) ;
+    grid-template-rows: 600px 100px;
+    position: relative;
+}
+.l .six {
+    grid-column: 1/2;
+    grid-row: 1/2;
+}
+.l .six {
+    grid-column: 1/2;
+    grid-row: 1/2;
+}
+.l .seven {
+    grid-column: 1/5;
+    grid-row: 2/3;
+    
+}
+.e::before{
+    position: absolute;
+    content: "";
+    width: 60px;
+    height: 60px;
+    background-color: #fea604;
+    right: 10px;
+    top: 20px;
+    animation: move-one 5s linear;
+}
+@keyframes move-one {
+    0%{
+        right: 10px;
+        top: 20px;
+    }
+    10%{
+        right: 320px;
+        top: 20px;
+    }
+    20%{
+        right: 320px;
+        top: 320px;
+    }
+    30%{
+        right: 20px;
+        top: 320px;
+    }
+    40%{
+        right: 320px;
+        top: 320px;
+    }
+    50%{
+        right: 320px;
+        top: 620px;
+    }
+    60%{
+        right: 20px;
+        top: 620px;
+    }
+    75%{
+        right: 320px;
+        top: 620px;
+    }
+    85%{
+        right: 320px;
+        top: 20px;
+    }
+    100%{
+        right: 10px;
+        top: 20px;
+    }
+    
+}
+.l::before{
+    position: absolute;
+    content: "";
+    width: 60px;
+    height: 60px;
+    background-color: #fea604;
+    right: 10px;
+    bottom: 20px;
+    opacity: 0;
+    animation: move-two 3s 5s linear;
+}
+@keyframes mone-two {
+    0%{
+    right: 10px;
+    bottom: 20px;
+    opacity: 0;
+    }
+    10%{
+    right: 10px;
+    bottom: 20px;
+    opacity: 1;
+    }
+    40%{
+        right: 320px;
+        bottom: 20px;
+        opacity: 1;
+    }
+    90%{
+        right: 320px;
+        bottom: 620px;
+        opacity: 1;
+    }
+    100%{
+        right: 320px;
+        bottom: 620px;
+        opacity: 0;
+    }
+}
